@@ -1,0 +1,151 @@
+product,impact_category,unit,per_kg,per_kg_protein,per_kg_diaas_protein
+beef,Acidification,mol H+ eq,0.388884,1.86069,1.66131
+beef,Climate change,kg CO2 eq,27.435,131.268,117.202
+beef,Climate change (biogenic),kg CO2 eq,20.4094,97.653,87.1891
+beef,Climate change (fossil),kg CO2 eq,7.12324,34.0826,30.4305
+beef,Climate change (land use),kg CO2 eq,-0.0976458,-0.467206,-0.417143
+beef,Ecotoxicity freshwater,CTUe,90.0767,430.99,384.807
+beef,Ecotoxicity freshwater (inorganics),CTUe,28.7348,137.487,122.755
+beef,Ecotoxicity freshwater (organics),CTUe,60.8864,291.323,260.107
+beef,Eutrophication freshwater,kg P eq,0.00124209,0.00594304,0.00530622
+beef,Eutrophication marine,kg N eq,0.0808217,0.386708,0.34527
+beef,Eutrophication terrestrial,mol N eq,1.71534,8.20741,7.32795
+beef,Human toxicity cancer,CTUh,2.76118e-09,1.32114e-08,1.17958e-08
+beef,Human toxicity cancer (inorganics),CTUh,1.53315e-09,7.33568e-09,6.54963e-09
+beef,Human toxicity cancer (organics),CTUh,1.22803e-09,5.87574e-09,5.24613e-09
+beef,Human toxicity non-cancer,CTUh,3.80254e-07,1.8194e-06,1.62445e-06
+beef,Human toxicity non-cancer (inorganics),CTUh,3.37529e-07,1.61497e-06,1.44192e-06
+beef,Human toxicity non-cancer (organics),CTUh,4.27257e-08,2.0443e-07,1.82524e-07
+beef,Ionising radiation (human health),kBq U235 eq,1.48837,7.12141,6.35832
+beef,Land use,dimensionless (pt),1873.6,8964.61,8004.02
+beef,Ozone depletion,kg CFC11 eq,1.08099e-07,5.17221e-07,4.61799e-07
+beef,Particulate matter,disease incidence,2.58196e-06,1.23539e-05,1.10302e-05
+beef,Photochemical ozone formation (human health),kg NMVOC eq,0.0425993,0.203825,0.181984
+beef,Resource use fossils,MJ (net calorific),48.8895,233.922,208.856
+beef,Resource use minerals and metals,kg Sb eq,9.72973e-06,4.65538e-05,4.15654e-05
+beef,Water use,m3 world eq,2.15755,10.3232,9.21704
+pork,Acidification,mol H+ eq,0.0959748,0.461418,0.404755
+pork,Climate change,kg CO2 eq,5.87351,28.2381,24.7704
+pork,Climate change (biogenic),kg CO2 eq,2.16186,10.3936,9.11722
+pork,Climate change (fossil),kg CO2 eq,3.17901,15.2837,13.4069
+pork,Climate change (land use),kg CO2 eq,0.532613,2.56064,2.24619
+pork,Ecotoxicity freshwater,CTUe,153.181,736.45,646.012
+pork,Ecotoxicity freshwater (inorganics),CTUe,13.2589,63.7447,55.9166
+pork,Ecotoxicity freshwater (organics),CTUe,139.387,670.13,587.836
+pork,Eutrophication freshwater,kg P eq,0.00093388,0.00448981,0.00393845
+pork,Eutrophication marine,kg N eq,0.0268188,0.128937,0.113103
+pork,Eutrophication terrestrial,mol N eq,0.409574,1.96911,1.72729
+pork,Human toxicity cancer,CTUh,1.14586e-09,5.50893e-09,4.83242e-09
+pork,Human toxicity cancer (inorganics),CTUh,3.26927e-10,1.57177e-09,1.37875e-09
+pork,Human toxicity cancer (organics),CTUh,8.18926e-10,3.93715e-09,3.45366e-09
+pork,Human toxicity non-cancer,CTUh,5.05667e-08,2.43109e-07,2.13255e-07
+pork,Human toxicity non-cancer (inorganics),CTUh,3.61643e-08,1.73867e-07,1.52516e-07
+pork,Human toxicity non-cancer (organics),CTUh,1.44024e-08,6.92423e-08,6.07391e-08
+pork,Ionising radiation (human health),kBq U235 eq,2.32328,11.1696,9.79796
+pork,Land use,dimensionless (pt),373.956,1797.87,1577.09
+pork,Ozone depletion,kg CFC11 eq,8.48594e-08,4.07979e-07,3.57878e-07
+pork,Particulate matter,disease incidence,6.57361e-07,3.16039e-06,2.77229e-06
+pork,Photochemical ozone formation (human health),kg NMVOC eq,0.014032,0.0674619,0.0591773
+pork,Resource use fossils,MJ (net calorific),43.2651,208.006,182.462
+pork,Resource use minerals and metals,kg Sb eq,9.16525e-06,4.40638e-05,3.86526e-05
+pork,Water use,m3 world eq,2.04035,9.80938,8.60476
+chicken,Acidification,mol H+ eq,0.141988,0.67937,0.62905
+chicken,Climate change,kg CO2 eq,4.55974,21.817,20.201
+chicken,Climate change (biogenic),kg CO2 eq,0.153346,0.733712,0.679367
+chicken,Climate change (fossil),kg CO2 eq,3.33116,15.9386,14.758
+chicken,Climate change (land use),kg CO2 eq,1.07523,5.14465,4.76359
+chicken,Ecotoxicity freshwater,CTUe,95.5149,457.01,423.16
+chicken,Ecotoxicity freshwater (inorganics),CTUe,18.5981,88.9864,82.3953
+chicken,Ecotoxicity freshwater (organics),CTUe,75.0357,359.023,332.43
+chicken,Eutrophication freshwater,kg P eq,0.00107502,0.00514365,0.00476266
+chicken,Eutrophication marine,kg N eq,0.030313,0.145039,0.134296
+chicken,Eutrophication terrestrial,mol N eq,0.620354,2.96821,2.74836
+chicken,Human toxicity cancer,CTUh,6.39775e-09,3.06113e-08,2.83439e-08
+chicken,Human toxicity cancer (inorganics),CTUh,3.55341e-10,1.7002e-09,1.57427e-09
+chicken,Human toxicity cancer (organics),CTUh,6.0424e-09,2.89111e-08,2.67697e-08
+chicken,Human toxicity non-cancer,CTUh,6.01614e-08,2.87854e-07,2.66533e-07
+chicken,Human toxicity non-cancer (inorganics),CTUh,5.29726e-08,2.53458e-07,2.34684e-07
+chicken,Human toxicity non-cancer (organics),CTUh,7.18886e-09,3.43965e-08,3.18488e-08
+chicken,Ionising radiation (human health),kBq U235 eq,0.703545,3.36625,3.11692
+chicken,Land use,dimensionless (pt),424.748,2032.29,1881.76
+chicken,Ozone depletion,kg CFC11 eq,1.16558e-07,5.57693e-07,5.16385e-07
+chicken,Particulate matter,disease incidence,9.66391e-07,4.62389e-06,4.2814e-06
+chicken,Photochemical ozone formation (human health),kg NMVOC eq,0.0214422,0.102594,0.0949953
+chicken,Resource use fossils,MJ (net calorific),37.9432,181.547,168.1
+chicken,Resource use minerals and metals,kg Sb eq,6.98672e-06,3.34294e-05,3.09533e-05
+chicken,Water use,m3 world eq,1.6243,7.77177,7.19612
+egg,Acidification,mol H+ eq,0.0256829,0.200648,0.177564
+egg,Climate change,kg CO2 eq,1.35229,10.5648,9.34935
+egg,Climate change (biogenic),kg CO2 eq,0.0514896,0.402263,0.355984
+egg,Climate change (fossil),kg CO2 eq,1.02497,8.00755,7.08631
+egg,Climate change (land use),kg CO2 eq,0.275831,2.15493,1.90701
+egg,Ecotoxicity freshwater,CTUe,39.7181,310.297,274.599
+egg,Ecotoxicity freshwater (inorganics),CTUe,4.31128,33.6819,29.8069
+egg,Ecotoxicity freshwater (organics),CTUe,34.8129,271.976,240.686
+egg,Eutrophication freshwater,kg P eq,0.000415026,0.00324239,0.00286937
+egg,Eutrophication marine,kg N eq,0.0106168,0.0829441,0.0734017
+egg,Eutrophication terrestrial,mol N eq,0.109321,0.854074,0.755815
+egg,Human toxicity cancer,CTUh,4.40406e-10,3.44067e-09,3.04483e-09
+egg,Human toxicity cancer (inorganics),CTUh,1.0618e-10,8.29528e-10,7.34094e-10
+egg,Human toxicity cancer (organics),CTUh,3.34225e-10,2.61113e-09,2.31073e-09
+egg,Human toxicity non-cancer,CTUh,1.73027e-08,1.35178e-07,1.19626e-07
+egg,Human toxicity non-cancer (inorganics),CTUh,1.45714e-08,1.13839e-07,1.00743e-07
+egg,Human toxicity non-cancer (organics),CTUh,2.7313e-09,2.13382e-08,1.88834e-08
+egg,Ionising radiation (human health),kBq U235 eq,0.368652,2.8801,2.54875
+egg,Land use,dimensionless (pt),152.845,1194.1,1056.73
+egg,Ozone depletion,kg CFC11 eq,2.76386e-08,2.15926e-07,1.91085e-07
+egg,Particulate matter,disease incidence,1.66218e-07,1.29858e-06,1.14918e-06
+egg,Photochemical ozone formation (human health),kg NMVOC eq,0.0059191,0.046243,0.0409229
+egg,Resource use fossils,MJ (net calorific),10.8737,84.9505,75.1772
+egg,Resource use minerals and metals,kg Sb eq,2.10633e-06,1.64557e-05,1.45625e-05
+egg,Water use,m3 world eq,0.594268,4.64272,4.10859
+milk,Acidification,mol H+ eq,0.0153664,0.465648,0.401421
+milk,Climate change,kg CO2 eq,1.15582,35.0247,30.1937
+milk,Climate change (biogenic),kg CO2 eq,0.717611,21.7458,18.7464
+milk,Climate change (fossil),kg CO2 eq,0.329952,9.99853,8.61943
+milk,Climate change (land use),kg CO2 eq,0.108253,3.28038,2.82792
+milk,Ecotoxicity freshwater,CTUe,8.50355,257.683,222.141
+milk,Ecotoxicity freshwater (inorganics),CTUe,1.49926,45.432,39.1656
+milk,Ecotoxicity freshwater (organics),CTUe,6.97331,211.312,182.166
+milk,Eutrophication freshwater,kg P eq,9.18224e-05,0.00278249,0.0023987
+milk,Eutrophication marine,kg N eq,0.00397586,0.12048,0.103863
+milk,Eutrophication terrestrial,mol N eq,0.0668798,2.02666,1.74712
+milk,Human toxicity cancer,CTUh,1.47223e-10,4.4613e-09,3.84596e-09
+milk,Human toxicity cancer (inorganics),CTUh,4.67094e-11,1.41543e-09,1.2202e-09
+milk,Human toxicity cancer (organics),CTUh,1.00513e-10,3.04586e-09,2.62574e-09
+milk,Human toxicity non-cancer,CTUh,1.20182e-08,3.64187e-07,3.13955e-07
+milk,Human toxicity non-cancer (inorganics),CTUh,9.98941e-09,3.02709e-07,2.60956e-07
+milk,Human toxicity non-cancer (organics),CTUh,2.02879e-09,6.14784e-08,5.29987e-08
+milk,Ionising radiation (human health),kBq U235 eq,0.119615,3.62469,3.12474
+milk,Land use,dimensionless (pt),68.5608,2077.6,1791.04
+milk,Ozone depletion,kg CFC11 eq,7.98059e-09,2.41836e-07,2.08479e-07
+milk,Particulate matter,disease incidence,1.0234e-07,3.10121e-06,2.67346e-06
+milk,Photochemical ozone formation (human health),kg NMVOC eq,0.00236428,0.0716449,0.0617629
+milk,Resource use fossils,MJ (net calorific),3.1779,96.2998,83.0172
+milk,Resource use minerals and metals,kg Sb eq,5.84606e-07,1.77153e-05,1.52718e-05
+milk,Water use,m3 world eq,0.114438,3.46781,2.9895
+pea,Acidification,mol H+ eq,0.00197854,0.00955814,0.0147049
+pea,Climate change,kg CO2 eq,0.397306,1.91935,2.95286
+pea,Climate change (biogenic),kg CO2 eq,0.00013723,0.000662944,0.00101992
+pea,Climate change (fossil),kg CO2 eq,0.226866,1.09596,1.68611
+pea,Climate change (land use),kg CO2 eq,0.170302,0.822711,1.26572
+pea,Ecotoxicity freshwater,CTUe,18.5878,89.7957,138.148
+pea,Ecotoxicity freshwater (inorganics),CTUe,1.38438,6.68782,10.289
+pea,Ecotoxicity freshwater (organics),CTUe,16.7252,80.7976,124.305
+pea,Eutrophication freshwater,kg P eq,0.000274957,0.00132829,0.00204353
+pea,Eutrophication marine,kg N eq,0.00938327,0.0453297,0.0697384
+pea,Eutrophication terrestrial,mol N eq,0.00590277,0.0285157,0.0438706
+pea,Human toxicity cancer,CTUh,5.44368e-11,2.62979e-10,4.04585e-10
+pea,Human toxicity cancer (inorganics),CTUh,2.88703e-11,1.3947e-10,2.1457e-10
+pea,Human toxicity cancer (organics),CTUh,2.55663e-11,1.23508e-10,1.90014e-10
+pea,Human toxicity non-cancer,CTUh,4.86883e-09,2.35208e-08,3.61861e-08
+pea,Human toxicity non-cancer (inorganics),CTUh,4.2636e-09,2.0597e-08,3.16879e-08
+pea,Human toxicity non-cancer (organics),CTUh,6.05228e-10,2.9238e-09,4.49818e-09
+pea,Ionising radiation (human health),kBq U235 eq,0.0393817,0.190249,0.292693
+pea,Land use,dimensionless (pt),144.884,699.919,1076.81
+pea,Ozone depletion,kg CFC11 eq,2.82094e-08,1.36277e-07,2.09658e-07
+pea,Particulate matter,disease incidence,1.06862e-08,5.16238e-08,7.94218e-08
+pea,Photochemical ozone formation (human health),kg NMVOC eq,0.000731535,0.00353397,0.00543691
+pea,Resource use fossils,MJ (net calorific),2.04472,9.87785,15.1968
+pea,Resource use minerals and metals,kg Sb eq,4.93176e-07,2.38249e-06,3.66539e-06
+pea,Water use,m3 world eq,0.13687,0.661204,1.01724

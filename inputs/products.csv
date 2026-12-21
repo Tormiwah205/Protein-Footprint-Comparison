@@ -1,0 +1,7 @@
+product,agribalyse_process,ciqual_entry,ciqual_code,protein_g_per_100g,protein_basis,diaas,diaas_source,kg_product_per_kg_protein,kg_product_per_kg_diaas_protein
+beef,"Meat without bone, beef, for direct consumption {FR} U",Average of 21 raw beef cuts (minced excluded),see ciqual_cuts.csv,20.9,mean of raw cuts,1.12,"Ertl, Knaus and Zollitsch (2016), Animal 10(11):1883-1889",4.7847,4.272
+pork,"Meat without bone, pork {FR} U","Average of 11 raw pork cuts (back fat, jowl, belly and trimmings excluded)",see ciqual_cuts.csv,20.8,mean of raw cuts,1.14,"Ertl et al. (2016), Die Bodenkultur 67(2):91-103",4.8077,4.2173
+chicken,"Meat without bone, chicken, for direct consumption {FR} U","Chicken, meat, raw",36003,20.9,as listed,1.08,"Ertl et al. (2016), Die Bodenkultur 67(2):91-103",4.7847,4.4303
+egg,"Chicken egg, raw, without shell, at plant {FR} U","Egg, raw",22000,12.8,as listed,1.13,"Ertl et al. (2016), Die Bodenkultur 67(2):91-103",7.8125,6.9137
+milk,"Milk, whole, pasteurised, at plant {FR} U","Milk, whole, pasteurised",19024,3.3,as listed,1.16,"Ertl et al. (2016), Die Bodenkultur 67(2):91-103",30.303,26.1233
+pea,"Winter pea, conventional, 15% moisture, at farm gate {FR} U","Split pea, dried",20515,20.7,"23.8 g at 2.36% water, adjusted to 15% moisture: 23.8 x 85 / 97.64",0.65,"Ertl, Knaus and Zollitsch (2016), Animal 10(11):1883-1889",4.8309,7.4322

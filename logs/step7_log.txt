@@ -1,0 +1,75 @@
+== Part A: flow replacement ==
+mapping rows: 480, usable: 480, missing: 0
+processes to update: 10855
+  ...250 / 10855 processes checked
+  ...500 / 10855 processes checked
+  ...750 / 10855 processes checked
+  ...1000 / 10855 processes checked
+  ...1250 / 10855 processes checked
+  ...1500 / 10855 processes checked
+  ...1750 / 10855 processes checked
+  ...2000 / 10855 processes checked
+  ...2250 / 10855 processes checked
+  ...2500 / 10855 processes checked
+  ...2750 / 10855 processes checked
+  ...3000 / 10855 processes checked
+  ...3250 / 10855 processes checked
+  ...3500 / 10855 processes checked
+  ...3750 / 10855 processes checked
+  ...4000 / 10855 processes checked
+  ...4250 / 10855 processes checked
+  ...4500 / 10855 processes checked
+  ...4750 / 10855 processes checked
+  ...5000 / 10855 processes checked
+  ...5250 / 10855 processes checked
+  ...5500 / 10855 processes checked
+  ...5750 / 10855 processes checked
+  ...6000 / 10855 processes checked
+  ...6250 / 10855 processes checked
+  ...6500 / 10855 processes checked
+  ...6750 / 10855 processes checked
+  ...7000 / 10855 processes checked
+  ...7250 / 10855 processes checked
+  ...7500 / 10855 processes checked
+  ...7750 / 10855 processes checked
+  ...8000 / 10855 processes checked
+  ...8250 / 10855 processes checked
+  ...8500 / 10855 processes checked
+  ...8750 / 10855 processes checked
+  ...9000 / 10855 processes checked
+  ...9250 / 10855 processes checked
+  ...9500 / 10855 processes checked
+  ...9750 / 10855 processes checked
+  ...10000 / 10855 processes checked
+  ...10250 / 10855 processes checked
+  ...10500 / 10855 processes checked
+  ...10750 / 10855 processes checked
+exchanges replaced: 40420 in 10855 processes, errors: 0
+== Part B: EF 3.1 factors ==
+Acidification                                 added     0  (value differences on shared flows: 0)
+Climate change                                added     7  (value differences on shared flows: 0)
+Climate change (biogenic)                     added     0  (value differences on shared flows: 0)
+Climate change (fossil)                       added     7  (value differences on shared flows: 0)
+Climate change (land use)                     added     1  (value differences on shared flows: 0)
+Ecotoxicity freshwater                        added    48  (value differences on shared flows: 0)
+Ecotoxicity freshwater (inorganics)           added    34  (value differences on shared flows: 0)
+Ecotoxicity freshwater (organics)             added    15  (value differences on shared flows: 0)
+Eutrophication freshwater                     added     0  (value differences on shared flows: 0)
+Eutrophication marine                         added     2  (value differences on shared flows: 0)
+Eutrophication terrestrial                    added     0  (value differences on shared flows: 0)
+Human toxicity cancer                         added    16  (value differences on shared flows: 7)
+Human toxicity cancer (inorganics)            added    11  (value differences on shared flows: 7)
+Human toxicity cancer (organics)              added     5  (value differences on shared flows: 0)
+Human toxicity non-cancer                     added    33  (value differences on shared flows: 26)
+Human toxicity non-cancer (inorganics)        added    22  (value differences on shared flows: 25)
+Human toxicity non-cancer (organics)          added    12  (value differences on shared flows: 1)
+Ionising radiation (human health)             added     6  (value differences on shared flows: 0)
+Land use                                      added    50  (value differences on shared flows: 0)
+Ozone depletion                               added     2  (value differences on shared flows: 0)
+Particulate matter                            added     0  (value differences on shared flows: 0)
+Photochemical ozone formation (human health)  added     3  (value differences on shared flows: 0)
+Resource use fossils                          added     7  (value differences on shared flows: 0)
+Resource use minerals and metals              added     1  (value differences on shared flows: 0)
+Water use                                     added     6  (value differences on shared flows: 9)
+factors added in total: 288
+Done. Log: C:\Users\HP\lca_export\step7_log.txt

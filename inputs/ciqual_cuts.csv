@@ -1,0 +1,33 @@
+product,ciqual_code,ciqual_entry,protein_g_per_100g
+beef,6001,"Beef, rib, raw",18.7
+beef,6002,"Beef, shoulder, raw",21.4
+beef,6003,"Beef, chuck steak, raw",19.0
+beef,6102,"Beef, round, raw",20.7
+beef,6103,"Beef, rib steak, raw",19.4
+beef,6106,"Beef, eye of round, raw",22.9
+beef,6111,"Beef, sirloin steak, raw",22.3
+beef,6116,"Beef, tenderloin, raw",21.6
+beef,6122,"Beef, short ribs, raw",18.4
+beef,6130,"Beef, thin flank, raw",19.0
+beef,6140,"Beef, cheek, raw",22.3
+beef,6160,"Beef, topside, raw",23.1
+beef,6201,"Beef, steak or beef steak, raw",18.7
+beef,6202,"Beef, bolar-blade, raw",21.8
+beef,6204,"Beef, hanger steak, raw",19.9
+beef,6206,"Beef, rump steak, raw",23.5
+beef,6212,"Beef, flank steak, raw",20.4
+beef,6231,"Beef, stewing meat, raw",24.0
+beef,6240,"Beef, neck, raw",20.1
+beef,6270,"Beef, chuck, raw",21.2
+beef,6311,"Beef, oxtail, raw",21.5
+pork,28001,"Pork, shoulder, raw",18.9
+pork,28009,"Pork shoulder, raw",24.8
+pork,28100,"Pork, chop, raw",19.8
+pork,28102,"Pork, round steak, raw",20.2
+pork,28104,"Pork, rack, raw",22.7
+pork,28204,"Pork, filet mignon, raw",21.2
+pork,28300,"Pork, roast, raw",22.3
+pork,28302,"Pork, loin, raw",17.1
+pork,28400,"Pork, spare-ribs, raw",18.0
+pork,28460,"Pork, ham escalope, raw",21.5
+pork,28480,"Pork, eye of shortloin, raw",22.3
