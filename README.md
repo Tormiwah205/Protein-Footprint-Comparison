@@ -31,16 +31,33 @@ openLCA 2.7.1; Agribalyse 3.2 Core and BAFU:2026 v1.1 (openLCA Nexus); EF 3.1 Me
 
 In `bafu_mapping.tsv` the `match` column gives how each flow was matched: `rule` (explicit rule), `fuzzyNN` (name similarity score, reviewed) or `manual`.
 
-## Repository
-
+## Repository structure
 ```
-inputs/     products.csv, ciqual_cuts.csv
-mapping/    bafu_mapping.tsv, open_flow_demand.csv
-scripts/    openlca/ (run in openLCA, Tools > Developer tools > Python), analysis/ (Python 3)
-results/    results.csv, openlca_exports/
-logs/       step7_log.txt (log of link_bafu.py)
+protein_footprint_comparison/
+├── README.md
+├── protein_footprint_lca_report.docx
+├── inputs/
+│   ├── products.csv
+│   └── ciqual_cuts.csv
+├── mapping/
+│   ├── bafu_mapping.tsv
+│   └── open_flow_demand.csv
+├── scripts/
+│   ├── openlca/
+│   │   ├── export_open_flows.py
+│   │   ├── export_product_systems.py
+│   │   ├── export_bafu_ef31_factors.py
+│   │   ├── link_bafu.py
+│   │   └── fix_deforestation_free_soy.py
+│   └── analysis/
+│       ├── open_flow_demand.py
+│       └── build_results.py
+├── results/
+│   ├── results.csv
+│   └── openlca_exports/
+└── logs/
+    └── step7_log.txt
 ```
-
 
 ## Sources
 
